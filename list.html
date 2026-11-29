@@ -75,6 +75,9 @@
   .divider::after{background:linear-gradient(90deg,var(--gold),transparent)}
   .divider .dot{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
 
+  .mobile-break{display:none}
+  @media (max-width:520px){.mobile-break{display:block}}
+
   .intro{
     text-align:center;color:var(--ink-soft);font-size:14.5px;margin:18px auto 8px;max-width:560px;
   }
@@ -199,7 +202,7 @@
     <div class="subtitle">晨 會 影 片 集</div>
     <div class="divider"><span class="dot"></span></div>
     <div><a class="homelink" href="index.html"><span aria-hidden="true">←</span><span>返回首頁</span></a></div>
-    <p class="intro">依日期與標題列出晨會影片，點選影片縮圖即可前往播放頁。</p>
+    <p class="intro">依日期與標題列出晨會影片，<br class="mobile-break">點選影片縮圖即可前往播放頁。</p>
   </header>
 
   <main id="list" aria-live="polite"></main>
