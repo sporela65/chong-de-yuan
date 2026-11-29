@@ -177,7 +177,8 @@
     .thumb{width:96px}
   }
 
-.homelink{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:10px;padding:6px 10px;color:#7d211d;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-decoration:none}
+.homelink-row{display:flex;justify-content:center;margin-top:10px}
+.homelink{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 10px;color:#7d211d;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-decoration:none}
 .homelink:hover{color:#4f1714}
 .homelink span:last-child{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 </style>
@@ -201,8 +202,8 @@
     <h1>崇德園晨會</h1>
     <div class="subtitle">晨 會 影 片 集</div>
     <div class="divider"><span class="dot"></span></div>
-    <div><a class="homelink" href="index.html"><span aria-hidden="true">←</span><span>返回首頁</span></a></div>
     <p class="intro">依日期與標題列出晨會影片，<br class="mobile-break">點選影片縮圖即可前往播放頁。</p>
+    <div class="homelink-row"><a class="homelink" href="index.html"><span aria-hidden="true">←</span><span>返回首頁</span></a></div>
   </header>
 
   <main id="list" aria-live="polite"></main>
