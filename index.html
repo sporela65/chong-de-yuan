@@ -66,6 +66,9 @@
   .divider::after{background:linear-gradient(90deg,var(--gold),transparent)}
   .divider .dot{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
 
+  .mobile-break{display:none}
+  @media (max-width:520px){.mobile-break{display:block}}
+
   .intro{
     text-align:center;color:var(--ink-soft);font-size:14.5px;margin:18px auto 8px;max-width:560px;
   }
@@ -194,7 +197,7 @@
   </div>
 
 
-<header><div class="seal">晨</div><h1>崇德園晨會</h1><div class="subtitle">晨 會 影 片 集</div><div class="divider"><span class="dot"></span></div><p class="intro">依年月整理晨會影片，點選月份即可進入該月影片列表。</p></header><main id="home" aria-live="polite"></main><footer><div class="rule"></div><p>崇德園晨會影片集</p></footer></div><script>
+<header><div class="seal">晨</div><h1>崇德園晨會</h1><div class="subtitle">晨 會 影 片 集</div><div class="divider"><span class="dot"></span></div><p class="intro">依年月整理晨會影片，<br class="mobile-break">點選月份即可進入該月影片列表。</p></header><main id="home" aria-live="polite"></main><footer><div class="rule"></div><p>崇德園晨會影片集</p></footer></div><script>
 (function(){
   var home = document.getElementById('home');
   fetch('videos.json?v=' + Date.now(), {cache:'no-store'}).then(function(r){return r.json();}).then(function(videos){
