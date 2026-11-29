@@ -134,7 +134,7 @@
       <span class="seal">晨</span>
       <span class="name">崇德園晨會</span>
     </a>
-    <div><a class="back" href="index.html"><span class="back-arrow" aria-hidden="true">←</span><span>返回影片列表</span></a></div>
+    <div><a class="back" id="backlink" href="list.html"><span class="back-arrow" aria-hidden="true">←</span><span>返回影片列表</span></a></div>
   </header>
 
   <main id="main"></main>
@@ -157,10 +157,11 @@
     var v = null;
     videos.forEach(function(x){ if ((key && (x.id || x.date) === key) || (!key && x.date === legacyDate && !v)) v = x; });
     if (!v || !v.ready){
-      main.innerHTML = '<p class="missing">找不到這部影片。<br><br><a class="back" href="index.html">&larr; 返回影片列表</a></p>';
+      main.innerHTML = '<p class="missing">找不到這部影片。<br><br><a class="back" href="list.html">&larr; 返回影片列表</a></p>';
       return;
     }
     document.title = v.title + ' · 崇德園晨會';
+    var bl = document.getElementById('backlink'); if (bl) bl.href = 'list.html?month=' + v.date.slice(0,7);
     var p = v.date.split('-');
     var roc = (parseInt(p[0],10)-1911) + '.' + parseInt(p[1],10) + '.' + parseInt(p[2],10);
     var wk = '星期' + '日一二三四五六'.charAt(new Date(parseInt(p[0],10), parseInt(p[1],10)-1, parseInt(p[2],10)).getDay());
